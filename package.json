@@ -1,0 +1,20 @@
+{
+  "name": "our-expenses",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Our Expenses: expense input, dashboard and Dompet AI on Google Apps Script + Google Sheets",
+  "scripts": {
+    "login": "clasp login",
+    "check": "node scripts/check.mjs",
+    "pull": "clasp pull",
+    "push": "npm run check && clasp push -f",
+    "deploy": "npm run push && clasp deploy -i $DEPLOYMENT_ID -d \"Update from GitHub\"",
+    "open": "clasp open"
+  },
+  "devDependencies": {
+    "@google/clasp": "2.4.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
